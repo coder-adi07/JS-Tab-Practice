@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <div class="container mx-auto max-h-screen grid place-items-center">
+        <div class="w-[720px] border">
+            <div class="head flex *:w-full *:text-center *:py-3 *:border-r *:last:border-r-0 *:border-b [&_.active]:border-b-0 [&_.active]:font-bold cursor-pointer *:hover:bg-gray-500 [&_.active]:hover:bg-inherit">
+                <div class="active">Bogura</div>
+                <div>Khulna</div>
+                <div>Dhaka</div>
+                <div>Barishal</div>
+            </div>
+            <div class="details *:p-5 [&>div:not(.active)]:hidden">
+                <div class="active">
+                    Bogura ipsum dolor sit amet consectetur adipisicing elit. Nostrum tempora eveniet ipsam, exercitationem distinctio sit id maxime. Eos eveniet excepturi perspiciatis amet. Assumenda, tempore eveniet veritatis possimus exercitationem modi eos.
+                </div>
+                <div>
+                    Khulna ipsum dolor sit amet consectetur adipisicing elit. Alias repellendus modi enim accusantium? Quo, nisi incidunt modi error vero cumque delectus deserunt nobis repudiandae cupiditate praesentium ad, nemo, minus amet.
+                </div>
+                <div>
+                    Dhaka ipsum, dolor sit amet consectetur adipisicing elit. Necessitatibus quaerat veniam quia, eius consectetur architecto harum eligendi fugiat. Amet reprehenderit, laudantium dolorum culpa corrupti quia quibusdam excepturi aperiam placeat esse.
+                </div>
+                <div>
+                    Barishal ipsum dolor sit amet consectetur adipisicing elit. Alias quos reiciendis asperiores quia, temporibus totam autem aperiam fuga saepe illo sequi, quis atque eius debitis earum? Beatae odio dicta blanditiis.
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="./script.js"></script>
+  </body>
+</html>
